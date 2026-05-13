@@ -2,6 +2,8 @@ from modulo_registro import registrar_ticket
 from modulo_consulta import listar_tickets
 from modulo_cierre import cerrar_ticket, reporte
 
+print("Hola Mundo Pedro Faviny Osorio Varela")
+
 while True:
     print("1. Registrar ticket")
     print("2. Ver tickets")
